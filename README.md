@@ -73,8 +73,8 @@ By analyzing different password structures, it became clear that longer and more
 Results: 
 | Password                   | Score | Strength Level | 
 | -------------------------- | ----- | -------------- | 
-| ashi123                    | 20%   | Very Weak      | 
-| Ashi@123                   | 45%   | Weak           | 
-| Ashi@1234                  | 60%   | Medium         | 
-| Ashi@2026Secure            | 85%   | Strong         | 
+| ashi123                    | 37%   | Weak           | 
+| Ashi@123                   | 79%   | Strong         | 
+| Ashi@1234                  | 89%   | Very Strong    | 
+| Ashi@2026Secure            | 100%  | Very Strong    | 
 | Eren@Mikasa1989            | 100%  | Very Strong    | 
